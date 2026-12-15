@@ -1,0 +1,23 @@
+{
+  "name": "video-production-core",
+  "version": "0.1.0-alpha.1",
+  "description": "将独立片段编排为确定的逐帧时间轴，检查轨内冲突并计算总时长。",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "exports": "./src/index.js",
+  "files": [
+    "src/",
+    "docs/",
+    "examples/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/basic.js",
+    "check": "node --check src/index.js && node --check examples/basic.js && node --test",
+    "verify:package": "node tools/verify-package.js"
+  }
+}
