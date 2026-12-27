@@ -4,6 +4,10 @@
 
 首版提供一个可执行的 JavaScript 接口。适用于剪辑工作台及离线排片检查器。仅使用标准库，无需网络服务、模型、素材或账号。
 
+**当前接口的接入示例**　[拆分、替换与连续覆盖](docs/requirements.md#拆分与替换时的区间核对) · [目标帧与源帧](docs/architecture.md#拆分与替换时的区间核对) · [区间验收](docs/implementation.md#拆分与替换时的区间核对)
+
+**下一阶段设计 · 顺序排片与改动定位**　[需求](docs/requirements.md#下一阶段需求) · [架构](docs/architecture.md#下一阶段架构) · [实施与验收](docs/implementation.md#下一阶段实施与验收)。当前导出仍为 `planTimeline`。
+
 ## 本地验证
 
 需要 Node.js 22+ 和 npm。进入仓库根目录，依次执行以下命令。
